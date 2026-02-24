@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crmello | Milky Indulgence</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .logo-font { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+
+<body class="bg-[#FFF4E8] text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<!-- ================= NAVBAR ================= -->
+<header class="bg-[#2CBEC6] text-white py-4 shadow-md">
+    <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+      
+      <!-- Logo Image (Top Left) -->
+      <div class="flex items-center">
+        <img 
+        src="logo.png" 
+        alt="Crmello Logo" 
+        class="h-18 md:h-24 w-auto bg-white p-4 rounded-lg shadow-md object-contain"
+      />
+      </div>
+  
+      <!-- Pre-Order Button -->
+      <button onclick="scrollToOrder()" 
+        class="bg-white text-[#2CBEC6] px-5 py-2 rounded-full font-medium hover:scale-105 transition">
+        Pre-Order
+      </button>
+  
+    </div>
+  </header>
+
+<!-- ================= HERO ================= -->
+<section class="bg-[#2CBEC6] text-white py-24">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 items-center gap-12">
+
+    <div>
+      <h2 class="logo-font text-5xl md:text-6xl font-bold mb-4">
+        Crmello
+      </h2>
+      <p class="italic text-lg mb-6">Milky Indulgence</p>
+
+      <h3 class="text-3xl font-semibold mb-6">
+        Smoothness in Every Bite.
+      </h3>
+
+      <p class="mb-8 text-white/90 leading-relaxed">
+        Introducing Crmello — a luxuriously smooth milky chocolate crafted
+        for those who crave richness, creaminess, and premium indulgence.
+      </p>
+
+      <button onclick="scrollToOrder()" 
+        class="bg-white text-[#2CBEC6] px-6 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transition">
+        Reserve Yours Today
+      </button>
+    </div>
+
+    <div class="flex justify-center">
+      <!-- Replace with your chocolate image path -->
+      <img src="chocolate.png" alt="Crmello Chocolate"
+        class="rounded-2xl shadow-2xl w-73 md:w-90">
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PRODUCT SECTION ================= -->
+<section class="py-20 bg-[#FFF4E8]">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+
+    <h2 class="logo-font text-4xl font-bold mb-6 text-[#2CBEC6]">
+      Crafted for Chocolate Lovers
+    </h2>
+
+    <p class="max-w-2xl mx-auto mb-12 text-gray-600">
+      Every Crmello bar is made with a premium milk blend and silky cocoa
+      texture that melts perfectly in your mouth.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold mb-3">🥛 Rich Milk Blend</h3>
+        <p class="text-gray-600">
+          A creamy fusion of smooth milk and cocoa for ultimate indulgence.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold mb-3">🍫 Silky Texture</h3>
+        <p class="text-gray-600">
+          Soft, melt-in-mouth experience crafted with precision.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold mb-3">🎁 Perfect for Gifting</h3>
+        <p class="text-gray-600">
+          Elegant packaging designed to impress.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRE-ORDER SECTION ================= -->
+<section id="order" class="py-20 bg-[#2CBEC6] text-white">
+  <div class="max-w-3xl mx-auto px-6">
+
+    <h2 class="logo-font text-4xl font-bold text-center mb-10">
+      Pre-Order Crmello
+    </h2>
+
+    <form class="bg-white text-gray-800 p-10 rounded-3xl shadow-xl space-y-6">
+
+      <input type="text" placeholder="Full Name"
+        class="w-full border border-gray-300 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#2CBEC6]" required>
+
+      <input type="email" placeholder="Email Address"
+        class="w-full border border-gray-300 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#2CBEC6]" required>
+
+      <input type="tel" placeholder="Phone Number"
+        class="w-full border border-gray-300 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#2CBEC6]" required>
+
+      <input type="number" placeholder="Quantity"
+        class="w-full border border-gray-300 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#2CBEC6]" required>
+
+      <textarea placeholder="City / Delivery Address"
+        class="w-full border border-gray-300 p-4 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#2CBEC6]" rows="3"></textarea>
+
+      <button type="submit"
+        class="w-full bg-[#2CBEC6] text-white py-4 rounded-xl font-semibold hover:opacity-90 transition">
+        Submit Pre-Order
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-[#FFF4E8] py-10 text-center text-gray-600">
+  <h3 class="logo-font text-2xl font-bold text-[#2CBEC6] mb-3">Crmello</h3>
+  <p>Made with passion. Crafted with care.</p>
+  <p class="mt-3 text-sm">© 2026 Crmello. All rights reserved.</p>
+</footer>
+
+<script>
+function scrollToOrder() {
+  document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
